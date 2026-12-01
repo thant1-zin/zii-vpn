@@ -1,1 +1,1 @@
-# zii-vpn
+# Zii VPN
