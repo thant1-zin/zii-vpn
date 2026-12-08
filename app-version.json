@@ -1,1 +1,7 @@
-{"versionCode": 8, "versionName": "1.6.1", "apkUrl": "https://github.com/thant1-zin/zii-vpn/releases/download/v1.6.1/ZiiVPN-v1.6.1.apk", "notesEn": "Fixed the connected power button: clean single glass disc, no more cluttered glow — theme-matched glass in dark and light.", "notesMy": "ပြင်ဆင်ချက်: ချိတ်ထားချိန် power ခလုတ်ကြီး ရှင်းရှင်းလင်းလင်း glass ပုံစံ ဖြစ်သွားပါပြီ — အလင်းများပြီး ရှုပ်နေတာ မရှိတော့ပါ။"}
+{
+  "versionCode": 9,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/thant1-zin/zii-vpn/releases/download/v2.0/ZiiVPN-v2.0.apk",
+  "notesEn": "Zii VPN 2.0: INCY-style redesign with Cyber Blue and Cyber Green themes, provider usage card, real server ping, Per-App Proxy, Quick Settings tile, hotspot sharing, advanced tunnel settings, backup import/export, and 12 switchable app logos.",
+  "notesMy": "Zii VPN 2.0: Cyber Blue နှင့် Cyber Green theme များ၊ provider အသုံးပြုမှုပြကတ်၊ server ping အစစ်၊ Per-App Proxy၊ Quick Settings tile၊ hotspot sharing၊ အဆင့်မြင့် tunnel setting များ၊ backup import/export နှင့် ပြောင်းသုံးနိုင်သော app logo ၁၂ မျိုးပါဝင်သော ဒီဇိုင်းအသစ်။"
+}
